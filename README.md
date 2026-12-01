@@ -1,27 +1,29 @@
-# 📊 Qlik to Power BI Migration - Dominate Report
+# 📊 Qlik to Power BI Migration - Load Performance Report
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
 ![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge&logo=powerbi&logoColor=white)
 ![Migration](https://img.shields.io/badge/Migration-Success-brightgreen?style=for-the-badge)
 
-Complete migration of the Dominate Report from Qlik to Power BI, providing executives, managers, and brokers with identical analytical insights and enhanced interactivity using SQL Server as the backend.
+Complete migration of a freight brokerage's load performance report from Qlik to Power BI, providing executives, managers, and brokers with identical analytical insights and enhanced interactivity using SQL Server as the backend.
+
+> **Note:** Portfolio case study of a migration I delivered at a US freight brokerage. All screenshots are anonymised: company names, customers, report names and every figure are replaced with sample data. No client data is published.
 
 ## 📸 Dashboard Preview
 
 <table>
 <tr>
-<td><img src="IMG-20251111-WA0001.jpg" alt="Dashboard View 1" width="400"/></td>
-<td><img src="IMG-20251111-WA0002.jpg" alt="Dashboard View 2" width="400"/></td>
+<td><img src="images/qlik-summary.jpg" alt="Dashboard View 1" width="400"/></td>
+<td><img src="images/qlik-filters.jpg" alt="Dashboard View 2" width="400"/></td>
 </tr>
 <tr>
-<td colspan="2" align="center"><img src="IMG-20251111-WA0003.jpg" alt="Dashboard View 3" width="400"/></td>
+<td colspan="2" align="center"><img src="images/qlik-shippers.jpg" alt="Dashboard View 3" width="400"/></td>
 </tr>
 </table>
 
 ## 🎯 Objective
 
-Recreate the Dominate Report from Qlik in Power BI to provide the same analytical insights to executives, managers, and brokers using SQL Server as the backend, ensuring seamless transition and enhanced user experience.
+Recreate a freight brokerage's load performance report from Qlik in Power BI to provide the same analytical insights to executives, managers, and brokers using SQL Server as the backend, ensuring seamless transition and enhanced user experience.
 
 ## ✨ Key Features
 
@@ -40,7 +42,7 @@ Recreate the Dominate Report from Qlik in Power BI to provide the same analytica
 ## 🛠️ Technical Architecture
 
 ### Data Sources
-- **MS SQL Server** - Replica of Qlik QVD tables
+- **MS SQL Server** - Staging tables replicating the Qlik data layer
 - **Office Score Card Dataset** - Performance benchmarking data
 
 ### Technology Stack
@@ -67,7 +69,7 @@ Recreate the Dominate Report from Qlik in Power BI to provide the same analytica
 ## 🔄 Migration Process
 
 ### Phase 1: Data Migration
-- ✅ Replicated Qlik QVD tables to SQL Server
+- ✅ Replicated the Qlik data layer into SQL Server staging tables
 - ✅ Validated data integrity and completeness
 - ✅ Established refresh schedules
 
@@ -116,15 +118,11 @@ Recreate the Dominate Report from Qlik in Power BI to provide the same analytica
 
 ### Prerequisites
 - Power BI Desktop (latest version)
-- SQL Server access credentials
-- Network connectivity to data source
 
 ### Opening the Report
 1. Clone this repository
-2. Open Power BI file in Power BI Desktop
-3. Update data source connection settings
-4. Enter SQL Server credentials
-5. Refresh data to load latest information
+2. Review the screenshots and the approach below
+3. Note: the .pbix is not published, as it was built on client data
 
 ## 📁 Project Structure
 
@@ -132,10 +130,10 @@ Recreate the Dominate Report from Qlik in Power BI to provide the same analytica
 Qlik-To-Power-BI-Migration/
 │
 ├── README.md                      # This file
-├── IMG-20251111-WA0001.jpg       # Dashboard screenshot 1
-├── IMG-20251111-WA0002.jpg       # Dashboard screenshot 2
-├── IMG-20251111-WA0003.jpg       # Dashboard screenshot 3
-└── [Dominate Report.pbix]        # Main Power BI file
+├── images/qlik-summary.jpg      # Summary page (sample data)
+├── images/qlik-filters.jpg      # Filter page
+├── images/qlik-shippers.jpg     # Shipper table (sample data)
+└── [Load Performance Report.pbix]        # Main Power BI file
 ```
 
 ## 🎓 Skills Demonstrated
